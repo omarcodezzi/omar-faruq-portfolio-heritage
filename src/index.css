@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #fff4df;
+  --color-cream-2: #f8ead0;
+  --color-tint-sand: #f3dfbc;
+  --color-tint-cream: #fbefd9;
+  --color-tint-rose: #f1d3c6;
+  --color-tint-sage: #dde5c8;
+  --color-gur: #4a2210;
+  --color-gur-2: #6b3518;
+  --color-caramel: #c9822b;
+  --color-caramel-2: #b47121;
+  --color-clay: #b5412a;
+  --color-leaf: #3f6b2e;
+  --color-ink: #2b1a10;
+  --color-muted: #7a6150;
+  --color-line: #ead7b5;
+  --color-gold-soft: #f2c46d;
+  --font-head: 'Merriweather', 'Noto Serif Bengali', Georgia, serif;
+  --font-body: 'Roboto', 'Noto Serif Bengali', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-head {
+    font-family: var(--font-head);
+  }
+}
+
+/* Subtle 3% fractalNoise paper texture */
+.paper-grain {
+  background-color: var(--color-cream);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+.wrap {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+  .wrap {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-line);
+  border-radius: 1.25rem;
+}
+
+.field {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1.5px solid var(--color-line);
+  border-radius: 0.85rem;
+  padding: 0.65rem 0.95rem;
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.field::placeholder {
+  color: var(--color-muted);
+  opacity: 0.75;
+}
+
+.field:focus {
+  outline: none;
+  border-color: var(--color-caramel);
+  box-shadow: 0 0 0 3px rgba(201, 130, 43, 0.22);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  border: 1px solid var(--color-line);
+  background-color: #ffffff;
+  padding: 0.42rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-ink);
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.chip:hover {
+  border-color: var(--color-caramel);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: background-color 0.18s ease, transform 0.15s ease, opacity 0.18s ease;
+  cursor: pointer;
+}
+
+.btn-caramel {
+  background-color: var(--color-caramel);
+  color: var(--color-gur);
+}
+
+.btn-caramel:hover:not(:disabled) {
+  background-color: var(--color-caramel-2);
+}
+
+.bg-gur-grad {
+  background: linear-gradient(135deg, #2b1206 0%, #5a2a0e 38%, #9a5418 72%, #d39237 100%);
+}
+
+.bg-gur-footer {
+  background-color: #4a2210;
+  background-image:
+    radial-gradient(640px circle at 18% 20%, rgba(201, 130, 43, 0.18), transparent 65%),
+    radial-gradient(560px circle at 84% 35%, rgba(154, 84, 24, 0.24), transparent 65%),
+    linear-gradient(180deg, #4a2210 0%, #3a1a0a 55%, #2b1206 100%);
+}
+
+.tabular-nums-label {
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: 0.01em;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+}
+
+@keyframes blink-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-caret {
+  animation: blink-caret 0.9s step-end infinite;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

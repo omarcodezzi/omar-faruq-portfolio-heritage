@@ -63,7 +63,8 @@ export interface ProjectItem {
     | 'bondhu'
     | 'madrasa'
     | 'bdgarments'
-    | 'qavyvren';
+    | 'qavyvren'
+    | 'designpaints';
   slides: {
     title: string;
     caption: string;
@@ -114,7 +115,7 @@ export const PROFILE = {
 
 export const STATS = [
   { value: '6+', label: 'Years industry experience' },
-  { value: '15+', label: 'Enterprise & personal systems' },
+  { value: '16+', label: 'Enterprise & personal systems' },
   { value: '60×', label: 'Batch query gain (2h → 2m)' },
   { value: 'NBR', label: 'Compliant VAT & FinTech' },
 ];
@@ -652,6 +653,41 @@ export const PROJECTS: ProjectItem[] = [
           { label: 'Certification', value: 'NBR Enlisted' },
           { label: 'Reports', value: 'Crystal + SQL' },
           { label: 'Forms', value: 'Mushak 6.3' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'design-paints-bd',
+    title: 'Design Paints BD (Khan Enterprise)',
+    subtitle: 'BILINGUAL ANGULAR SSG STUDIO WEBSITE',
+    category: 'Personal Projects',
+    period: 'Personal · Live',
+    featured: false,
+    liveUrl: 'https://design-paints-bd.netlify.app/en',
+    summary:
+      'SEO-optimized bilingual (EN/বাংলা) Angular 22 SSG website for a Dhaka decorative wall painting, waterproofing, and renovation studio featuring a color & texture catalog and Before/After slider.',
+    contributions: [
+      'Engineered a bilingual (/en and /bn) Angular 22 static site (@angular/ssr + postbuild SEO script) with full Bengali translations, searchable projects, and filterable gallery lightbox.',
+      'Built a Color & Texture Catalog (/en/catalog) featuring decorative texture filters, architectural hex color swatches, curated design collections, and a Before & After comparison slider.',
+      'Created a client-side Quotation Brief Builder (/en/request-quote) prefilling design references and formatting structured briefs for Phone, WhatsApp, Email, or Facebook handoff.',
+    ],
+    stack: ['Angular 22', 'Angular SSR / SSG', 'Tailwind CSS 4', 'TypeScript', 'Bilingual (EN/BN)', 'SEO', 'Netlify'],
+    architecture: {
+      frontend: 'Angular 22 + Tailwind CSS 4 bilingual UI with Before/After slider, catalog filters & gallery lightbox',
+      backend: 'Static SSG build (@angular/ssr + postbuild-seo.mjs) with zero server dependency',
+      dataLayer: 'Structured services, texture collections, hex swatches, and design-prefilled quote state',
+      impact: 'SEO-ready bilingual presence live on Netlify for Khan Enterprise in Uttara, Dhaka',
+    },
+    visualTheme: 'designpaints',
+    slides: [
+      {
+        title: 'Bilingual Catalog & Quote Brief Builder',
+        caption: 'Angular 22 SSG showcase with EN/বাংলা routing, hex color swatches, and Before/After slider.',
+        metrics: [
+          { label: 'Framework', value: 'Angular 22' },
+          { label: 'Build', value: 'SSG + SEO' },
+          { label: 'Hosting', value: 'Netlify' },
         ],
       },
     ],

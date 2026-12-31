@@ -94,9 +94,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenResume }) => {
         {/* Right Column: Roasted-Brown Engineer Dossier Summary (matching /checkout aside card) */}
         <aside className="rounded-[1.5rem] bg-[var(--color-gur)] p-6 text-[var(--color-cream)] shadow-xl">
           <div className="flex items-center gap-3.5">
-            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-[#f2c46d]/40 bg-[#2b1206]">
-              <span className="font-head text-xl font-bold text-[#f2c46d]">OF</span>
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}portrait.jpg`}
+              alt={PROFILE.name}
+              className="h-16 w-16 shrink-0 rounded-full border-2 border-[#f2c46d] bg-white object-cover object-top shadow-md"
+            />
             <div>
               <h2 className="font-head text-xl font-bold text-[var(--color-cream)]">
                 {PROFILE.name}
